@@ -1,0 +1,15 @@
+# Excel Template Placeholder
+This file should be replaced with your actual Excel template (.xlsx file).
+
+The template should have the following column headers in row 1:
+- Column A: Test Case ID
+- Column B: Test Type
+- Column C: Module/Component
+- Column D: Test Case Title
+- Column E: Preconditions
+- Column F: Test Data
+- Column G: Test Steps
+- Column H: Expected Results
+- Column I: Priority
+
+The application will append test cases starting from row 2.
