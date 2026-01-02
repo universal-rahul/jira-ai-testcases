@@ -86,4 +86,5 @@ uploads/
 uploads/*.xlsx
 *.pdf
 *.txt
-*.md
+# Allow README.md
+!README.md
